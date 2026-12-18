@@ -1,5 +1,5 @@
 {
-  "last_block": 140918515,
+  "last_block": 141136230,
   "tokens": {
     "0xA7aEb86b4cb0D5f1CbdB5Ea9C0EeB8d16758Fb25": {
       "name": "koyal",
@@ -143054,8 +143054,360 @@
       "graduated": false,
       "first_seen": "2026-12-18T06:16:45.044463+00:00",
       "infra_address": "0xC9bC9a3037c10d7BC9E5A51e189B52c845887CF3"
+    },
+    "0x59b989B511f606c5Bc211B6179E98CD878c06EB5": {
+      "name": "tst",
+      "symbol": "TST",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:56:45.253288+00:00",
+      "infra_address": "0x66871Ef96EDF39a0D1a8fb2776E47053f18886B6"
+    },
+    "0x77d7CaB41f2bFb5C15e8a5083930d68d5880242D": {
+      "name": "tst",
+      "symbol": "TST",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:56:45.380563+00:00",
+      "infra_address": "0x1c0Ca427cd1e3E76B65e7081B83e126Fb79efbff"
+    },
+    "0x61EfEc35437FFB39A045002FA993B6099774EF41": {
+      "name": "Kick",
+      "symbol": "KICK",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:56:45.772880+00:00",
+      "infra_address": "0x1672b6F3B11449C0Bcf40EFA50C50F70C7aC96ea"
+    },
+    "0xa5eCDf6f3c2E1bB7912Bfee1BC26b8905F0015b4": {
+      "name": "TST",
+      "symbol": "TST",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:56:46.035821+00:00",
+      "infra_address": "0x6eA98A4dFB6274Ddd026161c4e32651B85AEeC9F"
+    },
+    "0x727091dDd57558E612216C1cDE6ed26f01c91431": {
+      "name": "TBST",
+      "symbol": "TBST",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:56:46.292572+00:00",
+      "infra_address": "0xf98dEE74d89620452D54f3dAa379C520f2642Bbb"
+    },
+    "0x751a799b63071C2CcC4cCB7fdaB7a65f72d588f1": {
+      "name": "SpecialEducationalNeedDisability",
+      "symbol": "SEND",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:56:46.856781+00:00",
+      "infra_address": "0xBE502C7fE84f50B2c454ecE6986906542D455e63"
+    },
+    "0x3007Ec7A68Ed76e777e9223c2ebFb1c5F5E0E75F": {
+      "name": "SPORE",
+      "symbol": "SPORE",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:56:47.428679+00:00",
+      "infra_address": "0x68236A147F839C423C5b5E6feFD6069f8AA52814"
+    },
+    "0x77B495d982B99a6AE54D5aBB26848bc7F5448fe3": {
+      "name": "Chatr Reboot",
+      "symbol": "CHATR",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:56:47.985741+00:00",
+      "infra_address": "0x70efb4Da2abBfBf9be219153A887f4b6E2aA9D85"
+    },
+    "0x7E9F031Ca96fDeF7f76857363eE957Cf6e3F902e": {
+      "name": "MINSTREL",
+      "symbol": "MINSTREL",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:56:48.387452+00:00",
+      "infra_address": "0x003D2Ee90D290DE81C2849405fB63C316B428ECD"
+    },
+    "0xDb6c1Dd59f1F795BFe530Ec718a666f2CA3FeCC4": {
+      "name": "Imperion",
+      "symbol": "IMPRN",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:56:51.335326+00:00",
+      "infra_address": "0xD5E15586F12EeCf1fa4Ad6209ABe53e13Bd5741E"
+    },
+    "0x4BE236e18c8efA7CC737f9C7156F880c53D3ab31": {
+      "name": "AINSCRIPTIONS",
+      "symbol": "AINSCRP",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:56:51.456334+00:00",
+      "infra_address": "0x8a77e36AEa4eA64714ab8Fd8217cF020478253a0"
+    },
+    "0x8AA3b7C10e74Bcb000EC5DbC3d049328109aEd15": {
+      "name": "Advaitic",
+      "symbol": "ADVAITIC",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:56:51.767728+00:00",
+      "infra_address": "0x122972b0dA8f0f7dc97D34666E18B1b1bBE3cbFD"
+    },
+    "0xE18f43A7373918E8A585154b858C383D017Ee1F4": {
+      "name": "AssCoin",
+      "symbol": "AssCoin",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:56:52.038587+00:00",
+      "infra_address": "0x18CCC3471F75aA8FeB1949a816113D73Ae1B3575"
+    },
+    "0x126e25c7FC297C004CEf1fb29032672bF6795Fa3": {
+      "name": "Vestiarion",
+      "symbol": "VESTIARION",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:56:52.441311+00:00",
+      "infra_address": "0x3b4078a40693628CeeC9D26835C8C6927C102891"
+    },
+    "0xD87d095259E87746240AE576D1286cA20c6434b2": {
+      "name": "Roaring Kitty",
+      "symbol": "DONUT",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:56:53.542560+00:00",
+      "infra_address": "0x743a31642652a269e70C17f2e59dD8e0bAB4ba79"
+    },
+    "0x9a553efA1ccbFf66D76634206EF81D6d9932B52E": {
+      "name": "Vaelor",
+      "symbol": "VLOR",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:56:54.520178+00:00",
+      "infra_address": "0x94D8325fA5c5861689fC794B4f7601D57F167321"
+    },
+    "0x0e0bae4E5d48ea9cC6d241D9a7bcEB754e499D7D": {
+      "name": "TEST",
+      "symbol": "NOBUY",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:56:55.466679+00:00",
+      "infra_address": "0xB9f9317447f4c4C5e03623d11fBdB93E214C2D1F"
+    },
+    "0x04880E0e263e8dd2d8985fd1F6fD8eCa3811a338": {
+      "name": "openbar",
+      "symbol": "OPENBAR",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:56:55.589847+00:00",
+      "infra_address": "0x0A787f37fD0eA117b05E207C56d61871Cbc5b688"
+    },
+    "0x8d11949C384019AC34fA3EC8C52E50F4Cd798aeE": {
+      "name": "Ollie",
+      "symbol": "OLLIE",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:56:55.992814+00:00",
+      "infra_address": "0x09A0C0bb32070E1cDF4c69A268ED6E58b71395Cb"
+    },
+    "0x4a3884a4d08d113cE29Dc7D082ea166eF4229FcD": {
+      "name": "Scopex",
+      "symbol": "SCOPEX",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:56:56.597139+00:00",
+      "infra_address": "0x5437870975AE7a0cAF1BBD71F69898Eb8aB64351"
+    },
+    "0x97D09Ff097C3DD6CD30910A3c374BaA6e1EEec20": {
+      "name": "TESTT",
+      "symbol": "NOBUYNO",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:56:56.867721+00:00",
+      "infra_address": "0x03286500F96720a7cdE484Ea414217B6A91e181b"
+    },
+    "0xD5f9a0398170D907fA56B0e9D61623C77a9a3409": {
+      "name": "hourglass",
+      "symbol": "HOURGLASS",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:56:57.299722+00:00",
+      "infra_address": "0xEEb3C925144CbAaC0eA513570ef40a9a644c513e"
+    },
+    "0xb99853DDf9E92252295cC29f642D5BA211Bb64c0": {
+      "name": "Kickpad",
+      "symbol": "KICK",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:56:57.419954+00:00",
+      "infra_address": "0x8a7F916b5896441790560f01ed8Ad405c9F714B4"
+    },
+    "0x17c3D94D3D5274F47fCE7e96EDCdbF54dEB01bB9": {
+      "name": "SARY",
+      "symbol": "SARI",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:56:59.692746+00:00",
+      "infra_address": "0x9C86F86b747432C5E1FADcB3E5aE31Bef40CAB07"
+    },
+    "0xdC6e26f1C3c558AA1F96F4F38EeC4039066eC811": {
+      "name": "Minoic Intelligence",
+      "symbol": "MI",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:57:00.379051+00:00",
+      "infra_address": "0xDa880d3cAA054Ef98879Bb9D920d128A077b556B"
+    },
+    "0x362346f367363eaE4093643EF268fdC8E479DF4A": {
+      "name": "mivra",
+      "symbol": "MIVRA",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:57:00.521284+00:00",
+      "infra_address": "0x02Ed9a304d2B1A330EA5E7C08d6b38dE6408217e"
+    },
+    "0x66d2801a1E06bD733715E428B9eB6d4379284890": {
+      "name": "KICKPAD",
+      "symbol": "KICK",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:57:00.808600+00:00",
+      "infra_address": "0x111c47c1EDc73811ED6c5E5608caE9639f7d2d7b"
+    },
+    "0xDA55a7c04ee5831dA9E75a04b005e5A5ecCcEfAd": {
+      "name": "YodelPay",
+      "symbol": "YODELPAY",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:57:00.931097+00:00",
+      "infra_address": "0x36536F37D97a75F38f79BEA2d7f40b8c14C2c4fF"
+    },
+    "0xB04C73C32938F5aF82b2e4187517eE93Fd7cB1B4": {
+      "name": "The pursuit of proof",
+      "symbol": "PROOF",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:57:01.247776+00:00",
+      "infra_address": "0xbFE30404C5Fd2b37BA8a8e4504b6ca3c84522400"
+    },
+    "0x224B5dD6Cfb2C93E2Bf788C167051cA34945CE01": {
+      "name": "VLORA",
+      "symbol": "SARY",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:57:01.378101+00:00",
+      "infra_address": "0x79fF8316591B179e32571e60ddF0553D922638bf"
+    },
+    "0x03f66301b03578003fe643501ff5D0c2C067E428": {
+      "name": "RoboClaw",
+      "symbol": "RoboClaw",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:57:01.657352+00:00",
+      "infra_address": "0x9607e9D632502D9e6bAcA110A1bf69bF448D5307"
+    },
+    "0xfb5F95bc325Ac042819b5652062c4dAD9478F022": {
+      "name": "Coin",
+      "symbol": "COIN",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:57:01.775506+00:00",
+      "infra_address": "0xcafbd9649385964CD603330563C2f6e507c0d417"
+    },
+    "0xcf569F2446930D8C06d8565315Cd41C84e9eEF3F": {
+      "name": "Gentic",
+      "symbol": "GENTIC",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:57:01.925875+00:00",
+      "infra_address": "0x0B354d0997F9DFD25Db3e2AF9ca55cf564E8bE6A"
+    },
+    "0x2cB10208fde9F9fa6ea1dA45D94F46F81210A798": {
+      "name": "HeyRobin AI",
+      "symbol": "HEYROBINAI",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:57:02.601485+00:00",
+      "infra_address": "0x7dE2cda618d85e8e6C279A24e078e87dD760f94d"
+    },
+    "0xA5A2De38eb210381Db94a265f381D1b8c2bDDc28": {
+      "name": "God Candle",
+      "symbol": "Candle",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:57:03.304024+00:00",
+      "infra_address": "0x8d59A970ce795AB6A291aab0fa9be82303c852f4"
+    },
+    "0x026430F219AC4Cc4AE61e8e761502748380347f4": {
+      "name": "Subrosa",
+      "symbol": "SUBROSA",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:57:03.425402+00:00",
+      "infra_address": "0xDF5F754b78F288BaaB582a204D47b415f3Bd31d0"
+    },
+    "0x2838A555fb870e5B87A47690a6bF0aB1774ffC64": {
+      "name": "Tired",
+      "symbol": "TIRED",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:57:03.955018+00:00",
+      "infra_address": "0x86a163d623688fD7BeF55354783558b1F430154a"
+    },
+    "0x5249e2Ca594d7e6635b6298E475A9353CaCfbc75": {
+      "name": "Ramforce",
+      "symbol": "RAMFORCE",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:57:04.245011+00:00",
+      "infra_address": "0x3A872d35798093a8A56bfB96C67096f35B0A6E40"
+    },
+    "0xc21dDD3d3fD805B27EfD0dC259e4EcEC921be424": {
+      "name": "Bento",
+      "symbol": "BENTO",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:57:04.370144+00:00",
+      "infra_address": "0x4332E920159b8f0f39a72be5bCF0F0c958FB0d0F"
+    },
+    "0x04eE271281D1b9a2B27b0cCA96f9400Bf7C2705C": {
+      "name": "Onus",
+      "symbol": "ONUS",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:57:04.488036+00:00",
+      "infra_address": "0x428f49778fc5c9e0705e46dc8A5d465d9d4fbAC1"
+    },
+    "0xA32f319AA2c2a84D27e5314e1423f3C07F1aE2CE": {
+      "name": "RoboClaw",
+      "symbol": "ROBOCLAW",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:57:05.179128+00:00",
+      "infra_address": "0x18E801a8b9B88D575B60FB709F99538d3c3267c2"
+    },
+    "0x385bEfeF88fD3F4D511fFfebCcD3A558d48Cc0E5": {
+      "name": "ONUS",
+      "symbol": "ONUS",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:57:05.453258+00:00",
+      "infra_address": "0x0cdC3dDfFafbD078961811001D54Da95D074bBBF"
+    },
+    "0x4DF4C68a6AE8549D5857E781818dE7be385F305A": {
+      "name": "RoboClaw",
+      "symbol": "CLAW",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:57:05.723581+00:00",
+      "infra_address": "0x9cd37b8DA7bA4409a5a19197c8BABf00B67334F1"
+    },
+    "0xA8e09b739D89E8758202866029d1Ad866379d0b6": {
+      "name": "Dormer",
+      "symbol": "DORMER",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-18T12:57:06.134241+00:00",
+      "infra_address": "0x3575750fb613D85369B2f680FdA57C8F65ab10aD"
     }
   },
-  "last_checked_at": "2026-12-18T06:16:45.474632+00:00",
+  "last_checked_at": "2026-12-18T12:57:06.176560+00:00",
   "check_seq": 249680
 }
