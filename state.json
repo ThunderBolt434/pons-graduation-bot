@@ -1,5 +1,5 @@
 {
-  "last_block": 144388619,
+  "last_block": 144529482,
   "tokens": {
     "0xA7aEb86b4cb0D5f1CbdB5Ea9C0EeB8d16758Fb25": {
       "name": "koyal",
@@ -135014,8 +135014,386 @@
       "graduated": false,
       "first_seen": "2026-12-22T21:05:39.824441+00:00",
       "infra_address": "0xd8a8e4C2A99eA57d088a96a3B54552d43e031bE5"
+    },
+    "0x1e36A2978Db139a18cd6b3cc89F749Ce9b6e6409": {
+      "name": "Tenon",
+      "symbol": "Tenon",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:38.523850+00:00",
+      "infra_address": "0xA91C7a6AA9ABD32136442E224397027Cf115cA6c"
+    },
+    "0xEcB62d508D014581ec4c5117F2988031dA31f151": {
+      "name": "Anthropic Inu",
+      "symbol": "AI",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:39.133291+00:00",
+      "infra_address": "0xc8701BFD4f1b2377BD19dF69D495dE481Da3Af7E"
+    },
+    "0x7b176450D658f19d33ef00Fd51a36A0C0CF24fFc": {
+      "name": "Autism Penguin Illuminati",
+      "symbol": "API",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:39.552227+00:00",
+      "infra_address": "0xFa48d877a940128C253b3e7142B0E803740E0D87"
+    },
+    "0x3985BB1b588c22FBE3bDB24C934e71D1cE3268dD": {
+      "name": "Biscuit",
+      "symbol": "Biscuit",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:39.946326+00:00",
+      "infra_address": "0xB6f60a85F8b2b6c784b34B6Ba70160782ABC87ce"
+    },
+    "0x7567A873CCABc873179D9D0CA8762C53FfC270ec": {
+      "name": "SCAT",
+      "symbol": "SOPHISTICAT",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:40.758262+00:00",
+      "infra_address": "0x8046513913567801B90BaE4Ff20ECB26b092922F"
+    },
+    "0xAB48FaD8504D5321Cdc4AFDe9eEB9F8B468C28cf": {
+      "name": "SOPHISTICAT",
+      "symbol": "SCAT",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:40.947172+00:00",
+      "infra_address": "0x862518C9A53A65e84EC86911adFc3f55Df7ea0c1"
+    },
+    "0xEE782270C1F1D8B8C7A382335011702fCBcCe610": {
+      "name": "Ponycoin",
+      "symbol": "Ponycoin",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:41.134238+00:00",
+      "infra_address": "0xBa7Ebaf5ECBde88CCd440A0E8F6094BDd72a535d"
+    },
+    "0xDb148a09C81af946EDeF15C9476F757b77bc1A8b": {
+      "name": "Anonymous Ant",
+      "symbol": "zANT",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:43.786895+00:00",
+      "infra_address": "0xce73dcA1fD02e7A77312964092a1141f3a87E71C"
+    },
+    "0x947c2Bc1e9039C2205Ea3A7C593a28150BDeF015": {
+      "name": "Tenor",
+      "symbol": "TENOR",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:44.779113+00:00",
+      "infra_address": "0x890fb328d913fb0dAa6C606C57C315cB28113a50"
+    },
+    "0xFfe8EAcf7C7C30aad57701AEBA399fB370db2CfE": {
+      "name": "equity",
+      "symbol": "equity",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:45.167201+00:00",
+      "infra_address": "0x379c4093249fF7396cB3Fcb89d9beeB6DDCA091a"
+    },
+    "0x70817FE2Ba7D917Bb565b46F0a6cdb5550BCB595": {
+      "name": "Equity Coin",
+      "symbol": "EQUITY",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:45.349975+00:00",
+      "infra_address": "0xBeFB5eC25aE528e1eB9aF58F67F47bAd5e9D99b6"
+    },
+    "0x905841b5EA3B21a1e439891bb694A545328c8b5a": {
+      "name": "Equity Coin",
+      "symbol": "EQUITY",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:45.536809+00:00",
+      "infra_address": "0xa51302F2969cdCe438E60EeDc0975d7aC402eA9E"
+    },
+    "0xCF5BB30145d33f69df8E09154B29eA97687543C2": {
+      "name": "Equity Holder",
+      "symbol": "HOLDER",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:45.726160+00:00",
+      "infra_address": "0x615d258B6ACc0eC92377e780eFe3c1539C51a545"
+    },
+    "0xda7948B9E14726C282359265539b1ffF149a0C51": {
+      "name": "equititty",
+      "symbol": "EQUITITTY",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:45.912588+00:00",
+      "infra_address": "0xb35BaBf5d6B42AB6A2D83F71a8683bb9b5B78B5a"
+    },
+    "0x61DeCEFf109b815d3f415e5384844f465d0d42f8": {
+      "name": "equititty",
+      "symbol": "EQUITITTY",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:46.101319+00:00",
+      "infra_address": "0x22C9D9895171850C1A8fA0Cc95B53C8aB95f2250"
+    },
+    "0x5634a3c02C9f2A8039Ca72B76766Ef8Ef1495fba": {
+      "name": "halvex",
+      "symbol": "HALVEX",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:46.492817+00:00",
+      "infra_address": "0x2a8BB34d2D9B48817e7777599a2C8F624338b9D1"
+    },
+    "0xB19343e63d9b59F33Ab26880e23C684eDca9F5BD": {
+      "name": "Snitch",
+      "symbol": "Snitch",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:47.280288+00:00",
+      "infra_address": "0x556Efa2535d01DF6726fA7B22256C682e7f889C8"
+    },
+    "0xed9233f3f26f0fAbAE3d1C40195D24Ce11070e84": {
+      "name": "Trestle",
+      "symbol": "TRESTLE",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:48.109824+00:00",
+      "infra_address": "0x5Be4E5eaf83323EFc9c50d5012a18Fc78D9D94Db"
+    },
+    "0x4439C43132f62fCD18bf18b7D9865482958A9F6E": {
+      "name": "Top Gun Tenev",
+      "symbol": "TENEV",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:48.297862+00:00",
+      "infra_address": "0xb341171F4d4423224D840F83223cC4F9a28B0B21"
+    },
+    "0x2c1EBBf1aC0181a3f6BFE37aF96f697eD45EEf81": {
+      "name": "Top Gun Tenev",
+      "symbol": "GUN",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:48.486074+00:00",
+      "infra_address": "0x0bcb92ef995A3a2EC9446e7ead7B9F8777B3ef05"
+    },
+    "0x42D052D93c3036632910B4E15B43d14046Cc2c1C": {
+      "name": "Top Gun: Tenev",
+      "symbol": "GUN",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:48.670105+00:00",
+      "infra_address": "0x052aF4eaFAE53899a4D45e4E0Fe8044583c439dc"
+    },
+    "0xFcd18A21fDc9705E4973231A70Dc5881dd8d6F08": {
+      "name": "Top Gun: Tenev",
+      "symbol": "TENEV",
+      "source": "v2",
+      "graduated": true,
+      "first_seen": "2026-12-23T01:15:48.856025+00:00",
+      "infra_address": "0xf5d5795B5f8E6Bc0F0Fac1b20a92c4c128B4A628",
+      "graduated_at": "2026-12-23T01:15:51.689496+00:00"
+    },
+    "0x7D646c08B106909f87C0E51df43bd0dFd351a9bE": {
+      "name": "Top Tenev",
+      "symbol": "TENEV",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:49.044104+00:00",
+      "infra_address": "0xBF5814c48a4C12f35e7aDF9CC4C8bB16D7d9670e"
+    },
+    "0x551076f44061E8993d4892dF80621E9FfbE22c16": {
+      "name": "Top Gun: Tenev",
+      "symbol": "Tenev",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:49.225394+00:00",
+      "infra_address": "0x77E61CD886C10e2191494a769d2f59C8c8Ee9ac1"
+    },
+    "0xAbe84Cab0a020d6736431265af58b40E6D9201c9": {
+      "name": "the trencher",
+      "symbol": "vlad",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:49.412549+00:00",
+      "infra_address": "0xC5b6251FA6583fF03858D12fB1E1F541Ce28B335"
+    },
+    "0xB5EB1f4F29Fc3720e49999c15a478eA68D748Dce": {
+      "name": "Top Gun",
+      "symbol": "TENEV",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:49.602884+00:00",
+      "infra_address": "0x1ee8a71455AAbdC4c40aBe5764EeC407a38B88da"
+    },
+    "0x4984415E9bb571ca8F9EfE833e87bcc99f144AD8": {
+      "name": "Maverick Tenv",
+      "symbol": "MAVERICK",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:49.795821+00:00",
+      "infra_address": "0x89923A3f12Ea886Af3e51068c15DFD714a15c7A1"
+    },
+    "0x3D5dd4d5e7b246f3510645670021f79b2935A414": {
+      "name": "Maverick Tenv",
+      "symbol": "Tenv",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:49.983034+00:00",
+      "infra_address": "0xA4F435e2BB7901eE89f4722a58020403CbD3ba87"
+    },
+    "0x12534Ea3c817f2B369107C6AF53eC4c9f12931c4": {
+      "name": "Tenev",
+      "symbol": "Tenev",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:50.168253+00:00",
+      "infra_address": "0x13bcA31B3B2d82E773Ce8A22333D996DE41E8399"
+    },
+    "0xD6B1Bfc120134E9a9A608A5D5fdAFcc0EFdb8244": {
+      "name": "Top Gun Tenev",
+      "symbol": "Tenev",
+      "source": "v2",
+      "graduated": true,
+      "first_seen": "2026-12-23T01:15:50.348930+00:00",
+      "infra_address": "0x89bF992FF90052895EF4527e8b8b53D71CA9C175",
+      "graduated_at": "2026-12-23T01:15:52.204114+00:00"
+    },
+    "0x1Ad97C69a0A4ADa9ec6fd0E70d9c39Db354951a2": {
+      "name": "Top Gun Tenev",
+      "symbol": "TGT",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:50.530566+00:00",
+      "infra_address": "0xd807886AFE717eEFF988634E0cDbDF27Ce5CFF62"
+    },
+    "0x5Af72454434b7559465F72A6a158963918005928": {
+      "name": "Top Gun Tenev",
+      "symbol": "TENEV",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:50.721081+00:00",
+      "infra_address": "0x4eAc0faE6206D7A3f5AE4cF516aDD9C2e1eCB832"
+    },
+    "0xa2c38064b9e03A1B9F275152Ca0f192290362Cdf": {
+      "name": "Top Gun : Tenev",
+      "symbol": "Tenev",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:50.908066+00:00",
+      "infra_address": "0xd276F17DF5531df0F819541c1C32873F8dce0A6E"
+    },
+    "0x4566dC2e8D07674ABF58632A18FD45d64f9Ef1de": {
+      "name": "Top Gun Tenev",
+      "symbol": "TripleT",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:51.086790+00:00",
+      "infra_address": "0xae45F7F7A3dA815147AfB3272CaeE0333FbBEa40"
+    },
+    "0xb9813e2b915430BbBf09A03BA69faDeaBF32C771": {
+      "name": "Top Gun: Tenev",
+      "symbol": "TGT",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:51.268777+00:00",
+      "infra_address": "0x1455463623A0e0f14cBc2819a6Ab6896C766aCac"
+    },
+    "0xFcD98f943e8356127903f4588F3645F847Ab8Df4": {
+      "name": "Top Gun Tenev",
+      "symbol": "TTT",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:51.451848+00:00",
+      "infra_address": "0xdd3d03202Cf95F6Cc0011C69F9ee3d4861d9A7Ce"
+    },
+    "0x776369AcE440E042cBb59E5C694e428043b52660": {
+      "name": "Pete Tenev Mitchell",
+      "symbol": "TENEV",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:51.640713+00:00",
+      "infra_address": "0x233EEF9876C427bB63F8848b1571f00f2697bFe9"
+    },
+    "0x3CdA593A40DAb8045C1A1aAd27bfd4b5e6566cf0": {
+      "name": "Take the risk",
+      "symbol": "RISK",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:53.118083+00:00",
+      "infra_address": "0x7d95b830e92f3d51d188205b29b15125668Dc3Cc"
+    },
+    "0xb2a041da323dE1336df269a8d557517370c53dE6": {
+      "name": "onchain",
+      "symbol": "ONCHAIN",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:53.707966+00:00",
+      "infra_address": "0xB267d784710A9A4EA12491776C1Fc2D9Ee479b3F"
+    },
+    "0x225A0b028F459613b72D4628aA8a35Fb9a08EcF2": {
+      "name": "strive",
+      "symbol": "STRIVE",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:53.897453+00:00",
+      "infra_address": "0xb66c9f8b9f3763912D334603084F1663C58D4c18"
+    },
+    "0xc64caD6c923AFAb773bD1C12eD97d16cf8512501": {
+      "name": "Misanthropes",
+      "symbol": "MISANTHROPES",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:54.475701+00:00",
+      "infra_address": "0xd1E3e77357534648424b43369525881148A5da62"
+    },
+    "0x743e08E764aCcd327e550A5ca4C50973a033d309": {
+      "name": "Truck-Kun",
+      "symbol": "Truck-Kun",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:55.674103+00:00",
+      "infra_address": "0xB6202Ed069Be9989D7C1eBA9D99EDdA6013FA04d"
+    },
+    "0x5d5402E22f518E04f2051F01e54791Fd6f95782f": {
+      "name": "Arkham",
+      "symbol": "Arkham",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:57.085467+00:00",
+      "infra_address": "0xf89bd9FA1898cC80eA7Bd2800B703107309229Df"
+    },
+    "0x55B698a2Ae194c0A635E7eF3fA300cd746450034": {
+      "name": "Veya",
+      "symbol": "VEYA",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:57.476356+00:00",
+      "infra_address": "0x4b405d3b28f196bb38cE0439c3c74128187c3dbf"
+    },
+    "0xf7dF4011D10cba4D6F334A80a67cB737289b95b2": {
+      "name": "dog in hood",
+      "symbol": "dih",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:57.864918+00:00",
+      "infra_address": "0x51A89d3193Ac305a6Dfe67ad7411BE576EA75244"
+    },
+    "0xd522dc731Cb4426531b342B668E04d5A7F73922A": {
+      "name": "QuantumCoin",
+      "symbol": "QTC",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:58.056089+00:00",
+      "infra_address": "0xEb445FA9fC1fa34a21CEa6553cdE7483816492C1"
+    },
+    "0x4689fa524Bdd21BACfDf7BF2dd824878D7842899": {
+      "name": "Plugox",
+      "symbol": "PLUGOX",
+      "source": "v2",
+      "graduated": false,
+      "first_seen": "2026-12-23T01:15:58.239409+00:00",
+      "infra_address": "0x603198B579943c1Bd39C5902F86348A299623f93"
     }
   },
-  "last_checked_at": "2026-12-22T21:05:40.578585+00:00",
+  "last_checked_at": "2026-12-23T01:16:02.193622+00:00",
   "check_seq": 249680
 }
